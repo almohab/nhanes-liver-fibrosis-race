@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it."
+title: "Code for: Non-invasive liver fibrosis tests and race in NHANES 2021-2023"
+type: software
+repository-code: "https://github.com/almohab/nhanes-liver-fibrosis-race"
+authors:
+  - family-names: Almohab
+    given-names: Hadi
+    orcid: "https://orcid.org/0009-0001-4247-3119"
+    affiliation: "Nusa Putra University"
+  - family-names: Witarsyah
+    given-names: Deden
+    affiliation: "Nusa Putra University"
+  - family-names: Kusnadi
+    given-names: Adhi
+    affiliation: "Nusa Putra University"
+  - family-names: Fitriana
+    given-names: Laila
+    affiliation: "Universitas Sebelas Maret"
+  - family-names: Dewi
+    given-names: Deshinta Arrova
+    affiliation: "INTI International University"
+  - family-names: Junfithrana
+    given-names: Anggy Pradiftha
+    affiliation: "Nusa Putra University"
